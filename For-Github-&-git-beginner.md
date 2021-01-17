@@ -81,7 +81,7 @@ Engineへの招待を送ります！
 
 #### 準備5 リモートのソースコードを覗いてみよう
 
-EngienのHPのソースコードは https://github.com/ycu-engine/ycu-engine.github.io にあります。EngineのJPは[Gatsbyjs](https://www.gatsbyjs.com/)という`JavaScript`のフレームワークで作成されており、細部を変更するには`JavaScript`の知識が必要です。今回は自分の情報を追加するだけなので、手順通りに行えば問題ありません。
+EngienのHPのソースコードは https://github.com/ycu-engine/ycu-engine.github.io にあります。EngineのHPは[Gatsbyjs](https://www.gatsbyjs.com/)という`JavaScript`のフレームワークで作成されており、細部を変更するには`JavaScript`の知識が必要です。今回は自分の情報を追加するだけなので、手順通りに行えば問題ありません。
 
 メンバーの情報がある場所は、`src > data > members.ts`というファイルです。このファイルをみると他のメンバーの情報があることがわかるでしょう。今回はここに自分の情報を付け足します。
 
