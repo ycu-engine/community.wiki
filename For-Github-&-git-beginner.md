@@ -121,7 +121,7 @@ yarn -v
 
 gitにはbranch(ブランチ)という概念があります。
 
-![git:branchのイメージ](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/open_terminal_and_install_with_yarn.png?raw=true)
+![git:branchのイメージ](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/git_branchand_its_operations.png?raw=true)
 
 branchはそれぞれの作業を同じ別の軸として切り離して、作業が完了したりした段階で元の軸に合わせることを可能にすることができます。こうすることで、それぞれが同時にソースコードを変更しても他の人に上書きされるといったことをなくすことができるようになります。
 
