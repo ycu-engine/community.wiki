@@ -85,6 +85,28 @@ EngienのHPのソースコードは https://github.com/ycu-engine/ycu-engine.git
 
 メンバーの情報がある場所は、`src > data > members.ts`というファイルです。このファイルをみると他のメンバーの情報があることがわかるでしょう。今回はここに自分の情報を付け足します。
 
+#### 準備6 Node.jsとyarn
+
+Node.jsとは、JavaScriptという言語をパソコンで動作させるためのソフトウェアです。インストールについてはProgateのインストール方法がわかりやすいのでそれを参考にしてみてください。
+
+- [Windowsの方](https://prog-8.com/docs/nodejs-env-win)
+- [MacOSの方](https://prog-8.com/docs/nodejs-env)
+
+手順通りにして、Node.jsがPCにインストールされた後は`yarn`というソフトウェアを入手します。EngineのHPは`yarn`というツールを利用しています。
+
+ターミナル or コマンドプロンプトで以下を実行してください。
+
+```shell
+npm install -g yarn
+```
+
+その後
+```shell
+yarn -v
+```
+
+として`1.22.10`などと表示されれば問題ありません。
+
 ### ステップ1 リモートのソースコードをローカルに`clone`する。
 
 あれ、さっきはリモートのソースコードをローカルにダウンロードすることを`pull`って言わなかったっけ？と思った君、正解です。正解なんですが、一番初めにソースコードをダウンロードするときは*そっくりそのまま*`clone`するという意味で、最初は`clone`という動作を行います。
@@ -93,4 +115,92 @@ EngienのHPのソースコードは https://github.com/ycu-engine/ycu-engine.git
 
 以下の画像のようにすると`clone`することができます。URLには`https://github.com/ycu-engine/ycu-engine.github.io`を入力してください。
 
-![Github Desktopでクローンする方法](https://github.com/ycu-engine/community/blob/main/image/github_desktop_how_to_clone.png?raw=true)
+![Github Desktopでクローンする方法](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/github_desktop_how_to_clone.png?raw=true)
+
+### ステップ2 新しいbranchを作成し切り替える
+
+gitにはbranch(ブランチ)という概念があります。
+
+![git:branchのイメージ](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/open_terminal_and_install_with_yarn.png?raw=true)
+
+branchはそれぞれの作業を同じ別の軸として切り離して、作業が完了したりした段階で元の軸に合わせることを可能にすることができます。こうすることで、それぞれが同時にソースコードを変更しても他の人に上書きされるといったことをなくすことができるようになります。
+
+`Github Desktop`を使うと簡単にbranchを作成することができます。したの画像の指示に従って、branch名を入力する箇所には`feature/add-member-<自分の名前>`としてください。
+
+![branchの作り方](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/how-to-create-branch.png?raw=true)
+
+`create branch`を押せばbranchが作成され、自動的にそのbranchに切り替わります。
+
+### ステップ3 サイトを動かすために必要なものをインストールする
+
+その後したの画像の通り、`Open in Visiaul Studio Code`を押すことでエディターが開きます
+
+![Visual Studio Codeで開く](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/where_is_open_in_vscode.png?raw=true)
+
+すると`Visual Studio Code`が開くので、画像のようにターミナルを開いて`yarn`と入力し実行してください。
+
+![ターミナルを開いてyarnと実行する](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/open_terminal_and_install_with_yarn.png?raw=true)
+
+すると、自動でインストールが進むのでそのまましばらく待ちましょう。
+
+### ステップ4 自分の情報を付け加える
+
+`src/data/member.ts`を開いてください。
+
+![ファイルを開く](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/open-src_data_member.ts.png?raw=true)
+
+#### ステップ4.1 自分の名前を名前一覧に追加する
+
+Engineのサイトでは名前の不適切な名前をできないようにメンバーの名前一覧とメンバーの情報は分けて保存されています。まずは、自分の名前を名前一覧に追加しましょう！
+
+![名前一覧に追加](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/add_memebr_name.png?raw=true)
+
+#### ステップ4.2 自分の情報をメンバー一覧に加える
+
+次はメンバー一覧に自分の名前を含めその他の情報なども加えましょう。ファイル下部の`members`という場所に自分の情報を付け加えてください。
+
+![メンバー情報の追加](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/add_member_info.png?raw=true)
+
+また、画像の内容以外にも`Twitter`や`Github`などのソーシャルアカウントの紐付けや、自己申告で自身のスキルセットを書いたりすることができます。具体的にどうゆう情報を加えられるかについては、`export interface Member {`で始まる箇所を確認してみてください。
+
+#### ステップ4.3 ファイルを保存する
+
+ここまでできたらファイルを保存しましょう。
+
+- MacOSの方は`⌘ + S`
+- Windowsの方は`Ctrl + S`
+- もしくは、下の画像のようにやっても構いません。
+
+![ファイルの保存](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/save_file.png?raw=true)
+
+### ステップ5 変更内容をcommitしてpushする
+
+ここまでの変更をgitの変更履歴に追加しましょう。gitの変更履歴に追加することをcommit（コミット）するといいます。`Github Desktop`を開いてください。
+
+![commitする](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/commit_file_change.png?raw=true)
+
+![pushする](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/publich_branch.png?raw=true)
+
+### ステップ6 Pull Requestを作成する
+
+`push`が完了すると、`Create Pull Request`というボタンに変わるので、ボタンを押してPullRequest（プルリクエスト、PRと略されることもある）を作成する。
+
+Pull Requestとは、自分が新しいブランチで行った変更を元のブランチに取り込んでもらうための依頼のことです。EngineのHPではPull Requestを送ったあとに変更内容についてレビューしてもらう必要があります。レビューすることで既存のHPが壊れてしまうことをできる限り防ぐことができます。
+
+ボタンを押すと、ブラウザが立ち上がるので画像のように適宜変更してください。
+
+![PRを作成する](https://github.com/ycu-engine/community/blob/main/image/git_github_tutorial/create_pr.png?raw=true)
+
+### ステップ7 レビューしてもらう
+
+レビューしてもらうまでしばし待ちましょう。
+
+### ステップ8 mergeする
+
+レビューでOKをもらった後はmerge(マージ)しましょう！mergeとは変更内容をもとのソースコードに取り込むことです。
+
+### おわり
+
+今回のGithubとgitを利用した流れはその他のプロジェクトについても同様なので、是非覚えていってください！
+
+今後自身の情報を変更したい場合は今回と同じ手順で自分の情報を書き換えてPull Requestを作成しましょう！
