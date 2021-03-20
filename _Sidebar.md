@@ -1,2 +1,9 @@
+- general
+  - [[オリエンテーション For New Person]]
+  - [[活動記録の作成方法]]
+- beginner
+  - [[Roadmap for Beginner]]
+  - [[Github & git チュートリアル]]
+  - [[環境構築 for Windows ユーザー]]
 - kaggle
   - [[自然言語処理における前処理を行う関数を作ってみた]]
