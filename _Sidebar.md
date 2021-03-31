@@ -2,6 +2,7 @@
 
   - [[オリエンテーション For New Person]]
   - [[活動記録の作成方法]]
+  - [[団体規約の更新]]
   </details>
 
 - <details><summary>beginner</summary>
